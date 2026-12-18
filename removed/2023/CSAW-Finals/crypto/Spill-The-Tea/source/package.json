@@ -11,7 +11,7 @@
   },
   "devDependencies": {
     "typescript": "^5.0.2",
-    "vite": "^4.4.5"
+    "vite": "^6.4.6"
   },
   "dependencies": {
     "ogl": "^1.0.1",
