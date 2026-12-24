@@ -15,7 +15,7 @@
   "license": "MIT",
   "dependencies": {
     "consolidate": "^0.14.5",
-    "koa": "^2.3.0",
+    "koa": "^3.3.1",
     "koa-bodyparser": "^4.2.0",
     "koa-ejs": "^4.3.0",
     "koa-router": "^7.2.1",
